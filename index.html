@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lotes Industriales Infinity Group MB</title>
+
+<style>
+body {
+  background: linear-gradient(#0B4D32, #062E1E);
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+  margin: 0;
+}
+main {
+  max-width: 480px;
+  margin: auto;
+}
+h1 {
+  font-size: 36px;
+}
+.dorado {
+  color: #F7D44C;
+}
+.tarjeta {
+  background: #FFF9E6;
+  color: #062E1E;
+  padding: 22px;
+  border-radius: 20px;
+}
+.boton {
+  display: block;
+  background: #128C4A;
+  color: white;
+  padding: 20px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.flyer {
+  width: 100%;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+.beneficio {
+  background: #11683F;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 10px 0;
+}
+footer {
+  font-size: 12px;
+  margin-top: 30px;
+}
+footer a {
+  color: #F7D44C;
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<p class="dorado">✓ FORMULARIO RECIBIDO</p>
+
+<h1>¡PRONTO UN ASESOR
+<span class="dorado">SE COMUNICARA CONTIGO!</span></h1>
+
+<p>Gracias por registrate para los lotes industriales
+de Infinity Group MB.</p>
+
+<section class="tarjeta">
+
+<h2>ÚLTIMO PASO</h2>
+
+<p>Escríbeme al WhatsApp
+y recibe información sobre los lotes industriales.</p>
+
+<p id="contador">Abriendo el grupo en 3 segundos...</p>
+
+<a class="boton" id="whatsapp"
+href="https://wa.me/message/TKV3GGYZVPJ7E1">
+ESCRÍBEME AL WHATSAPP
+</a>
+
+</section>
+
+<img class="flyer" src="lotesNayeli.jpg"
+alt="Convocatoria de asesores Infinity Group MB">
+
+<h2 class="dorado">BENEFICIOS</h2>
+
+<div class="beneficio">💰 Inicia desde $8,000 dólares</div>
+<div class="beneficio">🏭 Ideales para: Centros Logísticos, Grifos o Cocheras</div>
+<div class="beneficio">🚢 A 20min del Megapuerto de Chancay</div>
+<div class="beneficio">🛣️ A 10min del Óvalo de Chancay</div>
+
+
+<footer>
+<p>INFINITY GROUP MB S.A.C.</p>
+<a href="privacidad.html">Política de privacidad</a>
+</footer>
+
+</main>
+
+<script>
+let segundos = 3;
+let enlace = document.getElementById("whatsapp");
+
+let cuenta = setInterval(function() {
+  segundos--;
+
+  document.getElementById("contador").textContent =
+    "Abriendo el grupo en " + segundos + "...";
+
+  if (segundos <= 0) {
+    clearInterval(cuenta);
+
+    document.getElementById("contador").textContent =
+      "Si no se abrió, presiona el botón verde.";
+
+    if (!enlace.href.endsWith("/TU_CODIGO")) {
+      window.location.href = enlace.href;
+    }
+  }
+}, 1000);
+</script>
+
+</body>
+</html>
